@@ -23,7 +23,7 @@ dev = [
     "faker==40.63.0",
     "feedparser==6.0.14",
     "jsonschema==4.26.0",
-    "jupyterlab==4.6.6",
+    "jupyterlab==4.6.7",
     "notebook==7.6.5",
     "mypy==2.4.1",
     "matplotlib==3.11.2",
